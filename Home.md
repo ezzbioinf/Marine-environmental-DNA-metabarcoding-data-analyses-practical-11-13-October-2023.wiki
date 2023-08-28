@@ -1,4 +1,5 @@
 Welcome to the RFRE wiki!
+Finding DNA Repeats by RFRE 
 
 A tool to FIND DNA REPEATS (tandem and short):
 RFRE is a mini tool to search for the repeated DNA sequences (SHORT REPEATS OR TANDEM REPEATS) characters by using the regular expression language (VB script). The Metacharcter and their behaviours in the context of regular expressions are the main methods to identify the different searched patterns and by different combination of Metacharcter, the programmed tool can search and detect the pattern of DNA sequence. 
