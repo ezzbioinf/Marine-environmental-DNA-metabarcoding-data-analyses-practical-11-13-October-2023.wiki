@@ -8,6 +8,9 @@ RFRE is a mini tool to search for the repeated DNA sequences (SHORT REPEATS OR T
 https://sourceforge.net/projects/rfret/files/
 https://sourceforge.net/projects/rfret/files/RFRE122019.exe/download
 
+*****Very important program must be downloaded before you run the EXE FILE OF RFRE*****
+1-VB6 Runtime Plus 2.2.exe , https://sourceforge.net/projects/vb6extendedruntime/
+
 **Preprint**
 Symposium power of virus 2018 in Croatia 
 
