@@ -45,7 +45,7 @@ https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LI
 ➡️#Download Mitogenomes 
 
 http://mitofish.aori.u-tokyo.ac.jp/download/
-#Hint you should download the DB of complete + partial mtDNA sequence file (mito-all)
+Hint you should download the DB of complete + partial mtDNA sequence file (mito-all)
 
 ➡️#makeblastdb
 
