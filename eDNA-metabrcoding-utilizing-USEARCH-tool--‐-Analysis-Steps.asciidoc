@@ -16,8 +16,8 @@ usearch -fastq_filter stripped.fq -fastq_maxee 1.0 \
   -fastaout filtered.fa -relabel Filt
 
 ➡️# Dereplication (unique), Find unique read sequences and abundances
-+
-+usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
+
+usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
 
 ➡️#Clustering algorithm in two main steps.
 
@@ -30,8 +30,8 @@ usearch -cluster_otus uniques.fa -otus otus.fa -relabel Otu
 usearch -unoise3 uniques.fa -zotus zotus.fa
 
 ✳️#OTU Table
-+
-+usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
+
+usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
 
 🧬️#Open the advanced home page of MiFish BLAST and Blastn of NCBI to hit the database of eDNA metabarcoding 12s rDNA
 
