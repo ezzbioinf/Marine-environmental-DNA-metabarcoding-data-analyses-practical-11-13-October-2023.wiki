@@ -1,15 +1,7 @@
 
-
-####################################################################################################
-❇️The steps of the metagenomic analysis depend on USEARCH program ,USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar
-❇️The steps of the analysis and setup of the pipeline are written and prepared by Mohammed Hassan , PhD of bioinformatics - Lab supervisior of molecular ecology lab of LAKES & FISH RESOURCES PROTECTION & DEVELOPMENT AGENCY (LFRPDA).
-####################################################################################################
-
-
-
 📍️WORKFLOW WITH USEARCH
 
-➡️#Merge the paired ends, merge the paired ends with fastq_mergepairs
+➡️#Merge the paired ends (merge the paired ends with fastq_mergepairs)
 
 usearch -fastq_mergepairs *R1* -fastq_maxdiffs 20 -fastqout merged.fq -threads 4
 
@@ -24,8 +16,8 @@ usearch -fastq_filter stripped.fq -fastq_maxee 1.0 \
   -fastaout filtered.fa -relabel Filt
 
 ➡️# Dereplication (unique), Find unique read sequences and abundances
-
-usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
++
++usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
 
 ➡️#Clustering algorithm in two main steps.
 
@@ -38,8 +30,8 @@ usearch -cluster_otus uniques.fa -otus otus.fa -relabel Otu
 usearch -unoise3 uniques.fa -zotus zotus.fa
 
 ✳️#OTU Table
-
-usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
++
++usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
 
 🧬️#Open the advanced home page of MiFish BLAST and Blastn of NCBI to hit the database of eDNA metabarcoding 12s rDNA
 
