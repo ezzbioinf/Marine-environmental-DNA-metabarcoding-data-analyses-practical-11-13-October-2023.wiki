@@ -57,6 +57,7 @@ blastn -db SerRivdb -query zotus.fa -out blastout.txt
 
 ---------------------------------------------------------------------------------------------------
 📍️WORKFLOW WITH MiFish Pipeline
+
 ➡️#Get the files from SRA database of NCBI
 
   fastq-dump --split-3 DRR126155
