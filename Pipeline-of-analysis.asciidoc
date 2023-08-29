@@ -5,30 +5,39 @@
 📍️WORKFLOW WITH USEARCH
 
 ➡️#Merge the paired ends, merge the paired ends with fastq_mergepairs
+
 usearch -fastq_mergepairs *R1* -fastq_maxdiffs 20 -fastqout merged.fq -threads 4
 
-➡️#Strip primers.
+➡️#Strip primers
+
 usearch -fastx_truncate merged.fq -stripleft 19 -stripright 20 \
   -fastqout stripped.fq
 
-➡️#Quality filter.
+➡️#Quality filter
+
 $usearch -fastq_filter stripped.fq -fastq_maxee 1.0 \
   -fastaout filtered.fa -relabel Filt
 
-➡️# Dereplication (unique), Find unique read sequences and abundances. 
+➡️# Dereplication (unique), Find unique read sequences and abundances
+
 usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
 
 ➡️#Clustering algorithm in two main steps
+
 ➡️ A) Make 97% OTUs and filter chimeras.
+
 usearch -cluster_otus uniques.fa -otus otus.fa -relabel Otu
 
 ➡️ B) Denoise: predict biological sequences and filter chimeras.
+
 usearch -unoise3 uniques.fa -zotus zotus.fa
 
 ✳️#OTU Table
 
 usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
+
 🧬️#Open the advanced home page of MiFish BLAST and Blastn of NCBI
+
 http://mitofish.aori.u-tokyo.ac.jp/blast/advanced/
 https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome
 
@@ -43,6 +52,7 @@ makeblastdb -in mito-all -dbtype nucl -input_type fasta -out SerRivdb
 blastn -db SerRivdb -query zotus.fa -out blastout.txt
 ---------------------------------------------------------------------------------------------------
 📍️WORKFLOW WITH MiFish Pipeline
+
 ➡️#http://mitofish.aori.u-tokyo.ac.jp/mifish/
 ➡️#Compressed Illumina paired-end/single-end FASTQ
 ➡️# fastq-dump --split-3 DRR126155
