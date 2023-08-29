@@ -14,24 +14,7 @@ usearch -fastx_truncate merged.fq -stripleft 19 -stripright 20 \
 usearch -fastq_filter stripped.fq -fastq_maxee 1.0 \
   -fastaout filtered.fa -relabel Filt
 
-➡️# Dereplication (unique), Find unique read sequences and abundances. 
-
-
-📍️WORKFLOW WITH MiFish Pipeline
-
-➡️#http://mitofish.aori.u-tokyo.ac.jp/mifish/
-
-➡️#Compressed Illumina paired-end/single-end FASTQ
-
-➡️# fastq-dump --split-3 DRR126155
-
-Then rename the two pairs of DRR126155 to S73_L001_R1_001.fastq.gz| S73_L001_R2_001.fastq.gz
-
-➡️#Drag and drop (or browse) your files , according to the Mifish pipeline we should  make sure that the names are different among samples. You can upload up to 40 files in a single run. 
-
-➡️# clustering of identical sequences, BLASTN searches are performed against the reference fish sequence database (MiFish Ref. DB.)
-🧬️#Submit and Analyze.
-
+➡️# Dereplication (unique), Find unique read sequences and abundances.
 
 usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
 
@@ -54,8 +37,6 @@ usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
 http://mitofish.aori.u-tokyo.ac.jp/blast/advanced/
 
 https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome
-
-
 
 
 📍️Create a custom database from a multi-FASTA file of sequences 
