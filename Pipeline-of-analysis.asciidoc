@@ -1,6 +1,6 @@
 ❇️The steps of the metabarcoding analysis depend on USEARCH program ,USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar
 
-❇️The steps of the analysis and setup of the pipeline are written and prepared by Mohammed Hassan , PhD of bioinformatics - Lab supervisior of molecular ecology lab of LAKES & FISH RESOURCES PROTECTION & DEVELOPMENT AGENCY (LFRPDA).
+❇️The steps of the analysis and setup of the pipeline are written and prepared by Mohammed Hassan , PhD in bioinformatics - Lab supervisior of molecular ecology lab of LAKES & FISH RESOURCES PROTECTION & DEVELOPMENT AGENCY (LFRPDA).
 
 📍️WORKFLOW WITH USEARCH
 
