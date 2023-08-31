@@ -16,18 +16,17 @@ parallel -j 3 fastq-dump --split-3 {} :::
 #Install fastqc quality control for high throughput sequence data:
 sudo apt-get update
 sudo apt-get install fastqc
+
+# Check that FastQC is installed
+fastqc -v
 -------------------------
-⬇️C)Setup Trim Galore is a wrapper around Cutadapt and FastQC to consistently apply adapter and quality trimming to FastQ files
+⬇️C)Setup Trim Galore is a wrapper around Cutadapt to consistently apply adapter and quality trimming to FastQ files
 #Install Cutadapt 
 sudo apt update
 sudo apt install cutadapt
-#Install fastqc
-sudo apt update
-sudo apt -y install fastqc
 # Check that cutadapt is installed
 cutadapt --version
-# Check that FastQC is installed
-fastqc -v
+
 # Install Trim Galore
 curl -fsSL https://github.com/FelixKrueger/TrimGalore/archive/0.6.10.tar.gz -o trim_galore.tar.gz
 tar xvzf trim_galore.tar.gz
