@@ -1,1 +1,1 @@
-[Analysis file of DNA Barcoding](https://www.ncbi.nlm.nih.gov/nucleotide/LC138010.1?report=genbank&log$=nuclalign&blast_rank=1&RID=F4K42Y1E013)
+[Analysis file of DNA Barcoding](https://docs.google.com/document/d/1zQNnZqHRC-87G98p5_uBgJYJsHu4f0H3/edit?usp=drive_link&ouid=109263389935662518950&rtpof=true&sd=true)
