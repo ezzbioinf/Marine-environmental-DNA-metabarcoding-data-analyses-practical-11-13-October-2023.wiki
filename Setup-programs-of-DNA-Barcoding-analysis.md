@@ -1,4 +1,4 @@
-`**Setup the programs and download the raw data files 1.5. Practical work (2h) & 1.6. Practical work (1h)
+Setup the programs and download the raw data files 1.5. Practical work (2h) & 1.6. Practical work (1h)
 
 Download Seqtrace program to open AB1 files, https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/seqtrace/seqtrace-win-0.9.0.zip
 Download the raw data of AB1 (4-F_C10_03.ab1) , https://drive.google.com/drive/folders/1_hJ3d8bK0iRpmG2LhlW0oj02LptdGWjB?usp=drive_link
