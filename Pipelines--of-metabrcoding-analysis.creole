@@ -1,28 +1,44 @@
-❇️This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
+## USEARCH pipeline
+- This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
+
+2.5.1 Checking the quality of the FASTQ and trimming the tail(.....).
+2.5.2 Assembly of paired-end reads (.....).
+2.5.3 Filtering for length and quality (.....).
+2.5.4 Pooling and dereplication (.....).
+2.5.6 OTU clustering (.....).
+2.5.7 Denoising (.....).
+2.5.8 Chimera removal (.....)
 
 
+- Merge the paired ends, merge the paired ends with fastq_mergepairs.
 
-➡️#Merge the paired ends, merge the paired ends with fastq_mergepairs.
-
+```bash
 usearch -fastq_mergepairs *R1* -fastq_maxdiffs 20 -fastqout merged.fq -threads 4
+```
 
-➡️#Strip primers
+- Strip primers
 
+```bash
 usearch -fastx_truncate merged.fq -stripleft 19 -stripright 20 \
   -fastqout stripped.fq
+```
 
-➡️#Quality filter
+- Quality filter
 
+```bash
 usearch -fastq_filter stripped.fq -fastq_maxee 1.0 \
   -fastaout filtered.fa -relabel Filt
+```
 
-➡️# Dereplication (unique), Find unique read sequences and abundances.
+- Dereplication (unique), Find unique read sequences and abundances.
 
+```bash
 usearch -fastx_uniques filtered.fa -sizeout -relabel Uniq -fastaout uniques.fa
+```
 
-➡️#Clustering algorithm in two main steps
+- Clustering algorithm in two main steps
 
-➡️# Make 97% OTUs and filter chimeras
+-- Make 97% OTUs and filter chimeras
 
 usearch -cluster_otus uniques.fa -otus otus.fa -relabel Otu
 
@@ -58,6 +74,10 @@ blastn -db SerRivdb -query zotus.fa -out blastout.txt
 
 
 📍️WORKFLOW WITH MiFish Pipeline
+
+2.6.1 MiFish Pipeline (.....).
+2.6.2 Graphical user interface methods for analyzing metabarcoding data (.....)
+
 
 ➡️#http://mitofish.aori.u-tokyo.ac.jp/mifish/
 
