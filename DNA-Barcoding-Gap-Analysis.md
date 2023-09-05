@@ -1,6 +1,7 @@
+## BARCODE OF LIFE DATA SYSTEM
 - This tutorial can be downloaded from [HERE](https://docs.google.com/document/d/1C2wqFts_3CHlw_2CiiQBmqD8P-OlgSu-/edit?usp=sharing&ouid=109263389935662518950&rtpof=true&sd=true).
 
-1.4.1 BARCODE OF LIFE DATA SYSTEM, Retrieving and BIN Database
+1.4.1 Retrieving and BIN Database
 
 1.4.2 Taxonomy 
 
@@ -65,4 +66,283 @@ G. Utilize the analysis panel to understand the DNA barcoding gaps
 …………………………………………………………………………………………………………….
 …………………………………………………………………………………………………………….
 ………………………………………………………………………………………………………………
+
+
+
+## Check for uniqueness and quality of DNA barcoding sequences
+- This tutorial can be downloaded from [HERE](https://docs.google.com/document/d/1zQNnZqHRC-87G98p5_uBgJYJsHu4f0H3/edit?usp=sharing&ouid=118071744945043991626&rtpof=true&sd=true).
+
+“Before starting the process of the quality control for the AB1 file we should navigate the Genbank report for registered Cymothiodae species and extract the primer information via the link “[Elthusa vulgaris mitochondrial COI gene for cytochrome c oxidase subunit - Nucleotide - NCBI (nih.gov)](https://www.ncbi.nlm.nih.gov/nucleotide/LC138010.1?report=genbank&log$=nuclalign&blast_rank=1&RID=F4K42Y1E013)
+
+
+A. Create folder AFGP on the desktop and download the AB1 file (4-F_C10_03.ab1) to AFGP folder
+
+B. Open the Seqtrace program (seqtrace.exe)  and create a new project then upload the AB1 file
+
+C. Add trace file to the project file 
+
+D. View the selected trace files
+
+E. Check the score quality for the sequenced file and analyze the type of the error on the chromatogram curve.
+
+The Most Highest scores 👍………………………………………………………………………………………          
+The Most Lowest scores 👎…………………………………………………………………………………………
+Noisy distribution locations: ………………………………………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………    
+
+
+F. What is the information of the AB1 file?
+Dye signal strength ? …………………………………………………………………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
+
+
+G. Open the setting of the Trace settings and add the forward and reverse primers 
+
+H. Where is the location of the reverse primer TAAACTTCAGGGTGACCAAAAAATCA ?
+……………………………………………………………………………………………………………………………….
+
+I. Save the working sequence to the project 
+
+J. Open the project setting and adjust the sequence trimming option as shown in the below figures (Fig 1. Fig 2. and Fig 3.)
+
+
+     
+Fig 1. View and change settings of the current project							
+
+Fig. 2. The Trace settings for primer sequences                      
+
+Fig. 3. The  sequence processing		
+
+k.  From Edit menu in the trace view recalculating the working seq after sequence  trimming  
+
+l.  What is the length of the working sequence and trace sequence ?   
+………………………………………………………………………………………………………………………………………………
+
+M. Save the working sequence (Query Sequence) then Hit the nt DB of NCBI via the following link Nucleotide BLAST: Search nucleotide databases using a nucleotide query (nih.gov) by the saved working sequence
+
+N. Specify the Organism database,  Cymothoidae (taxid:142082)
+
+O. Optimize the program to  highly similar sequences (megablast)
+
+P. Press Blast and define the status of the completeness of the gene 
+………………………………………………………………………………………………………………………………………………………..
+
+Q. Alignment view and select the CDS features 
+What is the meaning of the following annotations ?
+gene            45..>652       
+                /gene="COI"
+CDS             45..>652
+                /gene="COI"
+                /codon_start=1
+                /transl_table=5
+
+
+ 1.6.  Practical work (1h).   
+                1.6.1 Phylogenetic Analysis Steps 
+
+Select taxonomy then select the organism report
+
+Depending on organism report and e-value download the selected file 
+
+Add the query sequence to fasta file (seqdump.txt) which downloaded via Blast result in the tab of the description
+
+Run the Jal view application 
+
+From input file menu  upload the fasta file (seqdump.txt)
+
+From web services menu select the alignment sub-menu to run Mafft algorithm (default setting) to build multiple sequence alignment
+
+From menu calculate , calculate Tree then select Neighbour Joining algorithm
+
+Which clusters on the tree are closely related to each other?
+…………………………………………………………………………………………………………………………………….
+From file menu save as PNG image extension to the hard disk
+
+Save the aligned sequence which produced from step F. which related to Mafft program file then sub-menu output to text box (select Clustal format)
+
+Open MEGA application then convert Clustal format to mega format 
+
+Open the file session for mega extension 
+
+
+Select the sequence Data Explorer
+
+
+
+
+Construct phylogeny - Neighbour Joining and select Bootstrap  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+o. Display subtree to format the branches
+P. Comparison of phylogenetic tree construction methods MP and Nj ?
+……………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
