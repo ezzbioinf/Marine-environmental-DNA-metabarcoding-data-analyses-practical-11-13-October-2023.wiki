@@ -107,13 +107,16 @@ I. Save the working sequence to the project
 J. Open the project setting and adjust the sequence trimming option as shown in the below figures (Fig 1. Fig 2. and Fig 3.)
 
 ![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig4.jpg?raw=true)
-Fig 1. View and change settings of the current project							
+
+Fig 1. View and change the settings of the current project							
 
 ![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig5.jpg?raw=true)
+
 Fig. 2. The Trace settings for primer sequences                      
 
 ![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig6.jpg?raw=true)
-Fig. 3. The  sequence processing		
+
+Fig. 3. The  sequence processing
 
 k.  From Edit menu in the trace view recalculating the working seq after sequence  trimming  
 
