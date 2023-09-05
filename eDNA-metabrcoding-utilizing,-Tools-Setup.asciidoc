@@ -3,12 +3,13 @@
 ❇️The steps of the analysis and setup of the pipeline are written and designed by Mohammed Hassan, PhD of bioinformatics - Lab supervisor of molecular ecology lab of LAKES & FISH RESOURCES PROTECTION & DEVELOPMENT AGENCY (LFRPDA).
 
 
-A)Installing fastq-dump & parallel
+# A)Installing fastq-dump & parallel
 
+````
 sudo apt-get update
 sudo apt-get -y install sra-toolkit
 sudo apt install parallel
-
+````
 B)Setup the fastqc tool, quality control for high throughput sequence data:
 
 sudo apt-get update
