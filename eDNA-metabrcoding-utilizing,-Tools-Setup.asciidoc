@@ -1,7 +1,7 @@
 ❇️The metabarcoding analysis mainly depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar,PhD. However, other tools are also needed for the analysis.
 
 
-### A)Installing fastq-dump & parallel
+### A) Installing fastq-dump & parallel
 
 ```bash
 sudo apt-get update
@@ -9,7 +9,7 @@ sudo apt-get -y install sra-toolkit
 sudo apt install parallel
 ```
 
-### B)Setup the fastqc tool, quality control for high throughput sequence data:
+### B) Setup the fastqc tool, quality control for high throughput sequence data:
 
 ```bash
 sudo apt-get update
