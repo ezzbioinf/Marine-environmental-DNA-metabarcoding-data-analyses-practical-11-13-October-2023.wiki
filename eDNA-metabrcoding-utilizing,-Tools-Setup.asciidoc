@@ -1,6 +1,3 @@
-❇️The metabarcoding analysis mainly depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar,PhD. However, other tools are also needed for the analysis.
-
-
 ### A) Installing fastq-dump & parallel
 
 ```bash
