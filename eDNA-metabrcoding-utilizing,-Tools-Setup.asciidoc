@@ -33,22 +33,29 @@ sudo apt update
 sudo apt install cutadapt
 ```
 - Check that cutadapt is installed
+
 ```bash
 cutadapt --version
 ```
+
 - Install Trim Galore
 
 ```bash
 curl -fsSL https://github.com/FelixKrueger/TrimGalore/archive/0.6.10.tar.gz -o trim_galore.tar.gz
 tar xvzf trim_galore.tar.gz
 ```
+
 - Run Trim Galore
+
 ```bash
 ~/TrimGalore-0.6.10/trim_galore
 ```
+
 ### D) Setup usearch Ver. 10.0
+
 - Download the program from:
 http://www.drive5.com/downloads/usearch10.0.240_i86linux32.gz
+
 ```bash
 #Rename file
 
@@ -59,8 +66,10 @@ chmod a+x search
 
 #move files to /usr/local/bin/
 sudo mv usearch /usr/local/bin/
+```
 
-### E) Install blastn under Ubuntu
+### E) Install blastn
+
 ```bash
 sudo apt-get install ncbi-blast+
 ```
