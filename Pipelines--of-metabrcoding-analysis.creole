@@ -73,25 +73,22 @@ makeblastdb -in mito-all -dbtype nucl -input_type fasta -out SerRivdb
 blastn -db SerRivdb -query zotus.fa -out blastout.txt
 ```
 
-## WORKFLOW WITH MiFish Pipeline
+II. WORKFLOW WITH MiFish Pipeline
 
 2.6.1 MiFish Pipeline (.....).
 2.6.2 Graphical user interface methods for analyzing metabarcoding data (.....)
 
+- Download software
 
-➡️#http://mitofish.aori.u-tokyo.ac.jp/mifish/
+http://mitofish.aori.u-tokyo.ac.jp/mifish/
 
-➡️#Compressed Illumina paired-end/single-end FASTQ
+- Then rename the two pairs of DRR126155 to S73_L001_R1_001.fastq.gz| S73_L001_R2_001.fastq.gz
 
-➡️# fastq-dump --split-3 DRR126155
+- Drag and drop (or browse) your files, according to the Mifish pipeline we should make sure that the names are different among samples. You can upload up to 40 files in a single run. 
 
-Then rename the two pairs of DRR126155 to S73_L001_R1_001.fastq.gz| S73_L001_R2_001.fastq.gz
-
-➡️#Drag and drop (or browse) your files , according to the Mifish pipeline we should  make sure that the names are different among samples. You can upload up to 40 files in a single run. 
-
-➡️# clustering of identical sequences, BLASTN searches are performed against the reference fish sequence database (MiFish Ref. DB.)
+- clustering of identical sequences, BLASTN searches are performed against the reference fish sequence database (MiFish Ref. DB.)
 
 
-🧬️#Submit and Analyze.
+- Submit and Analyze.
 
 
