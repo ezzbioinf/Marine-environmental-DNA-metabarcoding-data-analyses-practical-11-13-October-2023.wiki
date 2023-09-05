@@ -13,7 +13,7 @@ Or from
 
 https://digitalworldbiology.com/FinchTV
 
-- Download  and install Jalview for multiple sequence alignment and tree building 
+- Download  and install Jalview for multiple sequence alignment and phylogenetic tree construction
 
 https://www.jalview.org/download/windows/
 
