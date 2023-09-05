@@ -1,4 +1,4 @@
-## BARCODE OF LIFE DATA SYSTEM
+## 1.4. BARCODE OF LIFE DATA SYSTEM
 - This tutorial can be downloaded from [HERE](https://docs.google.com/document/d/1C2wqFts_3CHlw_2CiiQBmqD8P-OlgSu-/edit?usp=sharing&ouid=109263389935662518950&rtpof=true&sd=true).
 
 1.4.1 Retrieving and BIN Database
@@ -69,7 +69,7 @@ G. Utilize the analysis panel to understand the DNA barcoding gaps
 
 
 
-## Check for uniqueness and quality of DNA barcoding sequences
+## 1.5. Check for uniqueness and quality of DNA barcoding sequences
 - This tutorial can be downloaded from [HERE](https://docs.google.com/document/d/1zQNnZqHRC-87G98p5_uBgJYJsHu4f0H3/edit?usp=sharing&ouid=118071744945043991626&rtpof=true&sd=true).
 
 “Before starting the process of the quality control for the AB1 file we should navigate the Genbank report for registered Cymothiodae species and extract the primer information via the link “[Elthusa vulgaris mitochondrial COI gene for cytochrome c oxidase subunit - Nucleotide - NCBI (nih.gov)](https://www.ncbi.nlm.nih.gov/nucleotide/LC138010.1?report=genbank&log$=nuclalign&blast_rank=1&RID=F4K42Y1E013)
@@ -130,32 +130,32 @@ P. Press Blast and define the status of the completeness of the gene
 
 Q. Alignment view and select the CDS features 
 What is the meaning of the following annotations ?
+```
 gene            45..>652       
                 /gene="COI"
 CDS             45..>652
                 /gene="COI"
                 /codon_start=1
                 /transl_table=5
+```
 
+## 1.6. Phylogenetic Analysis 
 
- 1.6.  Practical work (1h).   
-                1.6.1 Phylogenetic Analysis Steps 
+A. Select taxonomy then select the organism report
 
-Select taxonomy then select the organism report
+B. Depending on organism report and e-value download the selected file 
 
-Depending on organism report and e-value download the selected file 
+C. Add the query sequence to fasta file (seqdump.txt) which downloaded via Blast result in the tab of the description
 
-Add the query sequence to fasta file (seqdump.txt) which downloaded via Blast result in the tab of the description
+D. Run the Jal view application 
 
-Run the Jal view application 
+E. From input file menu  upload the fasta file (seqdump.txt)
 
-From input file menu  upload the fasta file (seqdump.txt)
+F. From web services menu select the alignment sub-menu to run Mafft algorithm (default setting) to build multiple sequence alignment
 
-From web services menu select the alignment sub-menu to run Mafft algorithm (default setting) to build multiple sequence alignment
+G. From menu calculate, calculate Tree then select Neighbour Joining algorithm
 
-From menu calculate , calculate Tree then select Neighbour Joining algorithm
-
-Which clusters on the tree are closely related to each other?
+H. Which clusters on the tree are closely related to each other?
 …………………………………………………………………………………………………………………………………….
 From file menu save as PNG image extension to the hard disk
 
