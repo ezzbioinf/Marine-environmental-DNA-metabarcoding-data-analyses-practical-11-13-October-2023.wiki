@@ -75,9 +75,6 @@ blastn -db SerRivdb -query zotus.fa -out blastout.txt
 
 ## MiFish workflow
 
-2.6.1 MiFish Pipeline (.....).
-2.6.2 Graphical user interface methods for analyzing metabarcoding data (.....)
-
 - Download software
 
 http://mitofish.aori.u-tokyo.ac.jp/mifish/
