@@ -73,7 +73,7 @@ makeblastdb -in mito-all -dbtype nucl -input_type fasta -out SerRivdb
 blastn -db SerRivdb -query zotus.fa -out blastout.txt
 ```
 
-II. MiFish workflow
+## MiFish workflow
 
 2.6.1 MiFish Pipeline (.....).
 2.6.2 Graphical user interface methods for analyzing metabarcoding data (.....)
