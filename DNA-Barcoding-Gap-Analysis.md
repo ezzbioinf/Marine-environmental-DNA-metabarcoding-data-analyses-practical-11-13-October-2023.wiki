@@ -1,13 +1,9 @@
-# DNA Barcoding Gap Analysis
-
-- Tutorial can be downloaded from [HERE]((https://docs.google.com/document/d/1C2wqFts_3CHlw_2CiiQBmqD8P-OlgSu-/edit?usp=sharing&ouid=109263389935662518950&rtpof=true&sd=true)
+- This tutorial can be downloaded from [HERE](https://docs.google.com/document/d/1C2wqFts_3CHlw_2CiiQBmqD8P-OlgSu-/edit?usp=sharing&ouid=109263389935662518950&rtpof=true&sd=true).
 
 1.4.1 BARCODE OF LIFE DATA SYSTEM, Retrieving and BIN Database
 1.4.2 Taxonomy 
 1.4.3 Barcode Gap Summary
  
-
-
 A. Open the link http://www.boldsystems.org/
 B. Create a new user name as shown in Figure 1.
  
