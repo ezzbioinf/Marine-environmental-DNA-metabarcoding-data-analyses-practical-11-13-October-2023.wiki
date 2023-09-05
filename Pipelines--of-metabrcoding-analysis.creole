@@ -2,8 +2,6 @@ I. USEARCH pipeline
 
 - This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
 
-
-
 - Merge the paired ends, merge the paired ends with fastq_mergepairs.
 
 ```bash
