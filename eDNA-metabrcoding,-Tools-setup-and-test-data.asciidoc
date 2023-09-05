@@ -81,6 +81,7 @@ sudo apt-get install ncbi-blast+
 ```bash
 fastq-dump --split-3 DRR126155
 ```
+
 ### Direct link
 
 - Forward reads (R1)
