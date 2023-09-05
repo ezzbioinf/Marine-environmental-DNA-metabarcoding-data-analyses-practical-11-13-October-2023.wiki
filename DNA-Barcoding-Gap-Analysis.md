@@ -24,7 +24,9 @@ E. Select the first retrieved record, BOLD:...............
 
 F. Select Genus records then view records in Figure 2.
 
+
 ![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig2.jpg?raw=true)
+
 
 Select all the ………… records as shown in Figure 3.
 
