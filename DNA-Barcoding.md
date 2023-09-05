@@ -106,12 +106,13 @@ I. Save the working sequence to the project
 
 J. Open the project setting and adjust the sequence trimming option as shown in the below figures (Fig 1. Fig 2. and Fig 3.)
 
-
-     
+![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig4.jpg?raw=true)
 Fig 1. View and change settings of the current project							
 
+![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig5.jpg?raw=true)
 Fig. 2. The Trace settings for primer sequences                      
 
+![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig6.jpg?raw=true)
 Fig. 3. The  sequence processing		
 
 k.  From Edit menu in the trace view recalculating the working seq after sequence  trimming  
@@ -157,47 +158,26 @@ G. From menu calculate, calculate Tree then select Neighbour Joining algorithm
 
 H. Which clusters on the tree are closely related to each other?
 …………………………………………………………………………………………………………………………………….
-From file menu save as PNG image extension to the hard disk
+I. From file menu save as PNG image extension to the hard disk
 
-Save the aligned sequence which produced from step F. which related to Mafft program file then sub-menu output to text box (select Clustal format)
+J. Save the aligned sequence which produced from step F. which related to Mafft program file then sub-menu output to text box (select Clustal format)
 
-Open MEGA application then convert Clustal format to mega format 
+K. Open MEGA application then convert Clustal format to mega format 
 
-Open the file session for mega extension 
+L. Open the file session for mega extension 
 
+![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig7.jpg?raw=true)
 
-Select the sequence Data Explorer
+M. Select the sequence Data Explorer
 
+![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig8.jpg?raw=true)
 
+N. Construct phylogeny - Neighbour Joining and select Bootstrap  
 
-
-Construct phylogeny - Neighbour Joining and select Bootstrap  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig9.jpg?raw=true)
 
 o. Display subtree to format the branches
-P. Comparison of phylogenetic tree construction methods MP and Nj ?
+P. Comparison of phylogenetic tree construction methods MP and Nj?
 ……………………………………………………………………………………………………………………………………
 ……………………………………………………………………………………………………………………………………
 ……………………………………………………………………………………………………………………………………
