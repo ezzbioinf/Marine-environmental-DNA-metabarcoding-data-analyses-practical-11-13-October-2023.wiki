@@ -10,39 +10,50 @@ sudo apt-get update
 sudo apt-get -y install sra-toolkit
 sudo apt install parallel
 ```
-B)Setup the fastqc tool, quality control for high throughput sequence data:
-
+### B)Setup the fastqc tool, quality control for high throughput sequence data:
+```bash
 sudo apt-get update
 sudo apt-get install fastqc
-
-# Check that FastQC is installed
+```
+- Check that FastQC is installed
+```bash
 fastqc -v
+```
+### C) Trim Galore is a wrapper around Cutadapt to consistently apply adapter and quality trimming to FastQ files
 
-C) Trim Galore is a wrapper around Cutadapt to consistently apply adapter and quality trimming to FastQ files
-
-#Install Cutadapt 
+- Install Cutadapt 
+```bash
 sudo apt update
 sudo apt install cutadapt
-
-# Check that cutadapt is installed
+```
+- Check that cutadapt is installed
+```bash
 cutadapt --version
-
-# Install Trim Galore
+```
+- Install Trim Galore
+```bash
 curl -fsSL https://github.com/FelixKrueger/TrimGalore/archive/0.6.10.tar.gz -o trim_galore.tar.gz
 tar xvzf trim_galore.tar.gz
-# Run Trim Galore
+```
+- Run Trim Galore
+```bash
 ~/TrimGalore-0.6.10/trim_galore
-
-D) Setup usearch Ver. 10.0
-#downlaod the program from:
+```
+### D) Setup usearch Ver. 10.0
+- Download the program from:
 http://www.drive5.com/downloads/usearch10.0.240_i86linux32.gz
+```bash
 #Rename file
-mv usearch11.0.667_i86linux32.gz usearch
-#Move files to /usr/local/bin/  (Ubuntu/Linux)
-# Set executable permissions
-chmod a+x usearch
-# move files to /usr/local/bin/
+
+mv usearch11.0.667_i86linux32.gz search
+
+#Set executable permissions
+chmod a+x search
+
+#move files to /usr/local/bin/
 sudo mv usearch /usr/local/bin/
 
-E) Install blastn under Ubuntu
+### E) Install blastn under Ubuntu
+```bash
 sudo apt-get install ncbi-blast+
+```
