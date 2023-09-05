@@ -1,5 +1,7 @@
 ## USEARCH pipeline
+
 - This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
+
 
 2.5.1 Checking the quality of the FASTQ and trimming the tail(.....).
 2.5.2 Assembly of paired-end reads (.....).
