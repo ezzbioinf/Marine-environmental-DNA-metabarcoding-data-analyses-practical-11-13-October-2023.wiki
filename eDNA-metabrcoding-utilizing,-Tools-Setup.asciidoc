@@ -5,11 +5,11 @@
 
 ## A)Installing fastq-dump & parallel
 
-````bash
+```bash
 sudo apt-get update
 sudo apt-get -y install sra-toolkit
 sudo apt install parallel
-````
+```
 B)Setup the fastqc tool, quality control for high throughput sequence data:
 
 sudo apt-get update
