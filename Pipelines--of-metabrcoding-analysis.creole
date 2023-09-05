@@ -3,14 +3,6 @@
 - This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
 
 
-2.5.1 Checking the quality of the FASTQ and trimming the tail(.....).
-2.5.2 Assembly of paired-end reads (.....).
-2.5.3 Filtering for length and quality (.....).
-2.5.4 Pooling and dereplication (.....).
-2.5.6 OTU clustering (.....).
-2.5.7 Denoising (.....).
-2.5.8 Chimera removal (.....)
-
 
 - Merge the paired ends, merge the paired ends with fastq_mergepairs.
 
