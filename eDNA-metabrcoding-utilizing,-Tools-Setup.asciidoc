@@ -10,18 +10,24 @@ sudo apt-get update
 sudo apt-get -y install sra-toolkit
 sudo apt install parallel
 ```
+
 ### B)Setup the fastqc tool, quality control for high throughput sequence data:
+
 ```bash
 sudo apt-get update
 sudo apt-get install fastqc
 ```
+
 - Check that FastQC is installed
+
 ```bash
 fastqc -v
 ```
+
 ### C) Trim Galore is a wrapper around Cutadapt to consistently apply adapter and quality trimming to FastQ files
 
 - Install Cutadapt 
+
 ```bash
 sudo apt update
 sudo apt install cutadapt
@@ -31,6 +37,7 @@ sudo apt install cutadapt
 cutadapt --version
 ```
 - Install Trim Galore
+
 ```bash
 curl -fsSL https://github.com/FelixKrueger/TrimGalore/archive/0.6.10.tar.gz -o trim_galore.tar.gz
 tar xvzf trim_galore.tar.gz
