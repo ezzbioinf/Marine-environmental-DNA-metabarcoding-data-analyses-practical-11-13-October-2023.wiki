@@ -6,23 +6,24 @@
 
 A)Installing fastq-dump & parallel
 
-````bash
 sudo apt-get update
 sudo apt-get -y install sra-toolkit
 sudo apt install parallel
-````
-⬇️B)Setup the fastqc tool
-#Install fastqc quality control for high throughput sequence data:
+
+B)Setup the fastqc tool, quality control for high throughput sequence data:
+
 sudo apt-get update
 sudo apt-get install fastqc
 
 # Check that FastQC is installed
 fastqc -v
--------------------------
-⬇️C)Setup Trim Galore is a wrapper around Cutadapt to consistently apply adapter and quality trimming to FastQ files
+
+C) Trim Galore is a wrapper around Cutadapt to consistently apply adapter and quality trimming to FastQ files
+
 #Install Cutadapt 
 sudo apt update
 sudo apt install cutadapt
+
 # Check that cutadapt is installed
 cutadapt --version
 
@@ -31,16 +32,17 @@ curl -fsSL https://github.com/FelixKrueger/TrimGalore/archive/0.6.10.tar.gz -o t
 tar xvzf trim_galore.tar.gz
 # Run Trim Galore
 ~/TrimGalore-0.6.10/trim_galore
--------------------------
-⬇️D) Setup usearch Ver. 10.0
+
+D) Setup usearch Ver. 10.0
+#downlaod the program from:
 http://www.drive5.com/downloads/usearch10.0.240_i86linux32.gz
 #Rename file
 mv usearch11.0.667_i86linux32.gz usearch
 #Move files to /usr/local/bin/  (Ubuntu/Linux)
-# set executable permissions
+# Set executable permissions
 chmod a+x usearch
 # move files to /usr/local/bin/
 sudo mv usearch /usr/local/bin/
--------------------------
-⬇️E) Install blastn under Ubuntu
+
+E) Install blastn under Ubuntu
 sudo apt-get install ncbi-blast+
