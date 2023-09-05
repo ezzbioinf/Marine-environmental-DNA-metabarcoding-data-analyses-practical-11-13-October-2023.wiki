@@ -1,4 +1,4 @@
-I. USEARCH pipeline
+I. USEARCH workflow
 
 - This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
 
@@ -73,7 +73,7 @@ makeblastdb -in mito-all -dbtype nucl -input_type fasta -out SerRivdb
 blastn -db SerRivdb -query zotus.fa -out blastout.txt
 ```
 
-II. WORKFLOW WITH MiFish Pipeline
+II. MiFish workflow
 
 2.6.1 MiFish Pipeline (.....).
 2.6.2 Graphical user interface methods for analyzing metabarcoding data (.....)
