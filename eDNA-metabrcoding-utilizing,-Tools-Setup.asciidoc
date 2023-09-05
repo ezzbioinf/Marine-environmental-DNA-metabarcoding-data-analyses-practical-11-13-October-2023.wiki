@@ -32,6 +32,7 @@ fastqc -v
 sudo apt update
 sudo apt install cutadapt
 ```
+
 - Check that cutadapt is installed
 
 ```bash
