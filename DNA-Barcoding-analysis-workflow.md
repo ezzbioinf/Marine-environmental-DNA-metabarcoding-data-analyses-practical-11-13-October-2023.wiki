@@ -7,9 +7,11 @@
 
 1.4.3 Barcode Gap Summary
  
+**1.4.1 Retrieving and BIN Database** 
+
 A. Open the link http://www.boldsystems.org/
 
-B. Create a new user name as shown in Figure 1.
+B. Create a new user name as a created one shown in Figure 1.
  
 ![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig1.jpg?raw=true)
 
@@ -23,6 +25,8 @@ D. Add the species ………. , select database BINS and press search
 
 E. Select the first retrieved record, BOLD:...............
 
+**1.4.2 Taxonomy**
+
 F. Select Genus records then view records in Figure 2.
 
 
@@ -33,7 +37,10 @@ Select all the ………… records as shown in Figure 3.
 
 ![alt text](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/master/Images/Fig3.jpg?raw=true)
 
+**1.4.3 Barcode Gap Summary**
+
 G. Utilize the analysis panel to understand the DNA barcoding gaps 
+
 …………………………………………………………………………………………………………….
 …………………………………………………………………………………………………………….
 …………………………………………………………………………………………………………….
@@ -86,21 +93,23 @@ D. View the selected trace files
 E. Check the score quality for the sequenced file and analyze the type of the error on the chromatogram curve.
 
 The Most Highest scores 👍………………………………………………………………………………………          
-The Most Lowest scores 👎…………………………………………………………………………………………
+The Most Lowest scores  👎………………………………………………………………………………………
 Noisy distribution locations: ………………………………………………………………………………………………………………………………………………………………
 ………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
-………………………………………………………………………………………………………………    
+………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………    
 
 
 F. What is the information of the AB1 file?
-Dye signal strength ? …………………………………………………………………………………………………………………………………………………………………………………………
+Dye signal strength ? 
+……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 ……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 
 
 G. Open the setting of the Trace settings and add the forward and reverse primers 
 
 H. Where is the location of the reverse primer TAAACTTCAGGGTGACCAAAAAATCA ?
-……………………………………………………………………………………………………………………………….
+
+……………………………………………………………………………………………………………………………….………………………………………………………………………………………………………………
 
 I. Save the working sequence to the project 
 
@@ -121,6 +130,7 @@ Fig. 3. The  sequence processing
 k.  From Edit menu in the trace view recalculating the working seq after sequence  trimming  
 
 l.  What is the length of the working sequence and trace sequence ?   
+
 ………………………………………………………………………………………………………………………………………………
 
 M. Save the working sequence (Query Sequence) then Hit the nt DB of NCBI via the following link Nucleotide BLAST: Search nucleotide databases using a nucleotide query (nih.gov) by the saved working sequence
