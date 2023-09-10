@@ -82,6 +82,8 @@ G. Utilize the analysis panel to understand the DNA barcoding gaps
 “Before starting the process of the quality control for the AB1 file we should navigate the Genbank report for registered Cymothiodae species and extract the primer information via the link “[Elthusa vulgaris mitochondrial COI gene for cytochrome c oxidase subunit - Nucleotide - NCBI (nih.gov)](https://www.ncbi.nlm.nih.gov/nucleotide/LC138010.1?report=genbank&log$=nuclalign&blast_rank=1&RID=F4K42Y1E013)
 
 
+**1.5.1 Check for uniqueness and quality of DNA barcoding sequences & 1.5.2 Learning to handle the Sequences and utilizing tools of quality control:**
+
 A. Create folder AFGP on the desktop and download the AB1 file (4-F_C10_03.ab1) to AFGP folder
 
 B. Open the Seqtrace program (seqtrace.exe)  and create a new project then upload the AB1 file
@@ -94,16 +96,22 @@ E. Check the score quality for the sequenced file and analyze the type of the er
 
 The Most Highest scores 👍………………………………………………………………………………………          
 The Most Lowest scores  👎………………………………………………………………………………………
-Noisy distribution locations: ………………………………………………………………………………………………………………………………………………………………
+
+Noisy distribution locations: 
+
+
+…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………….
 ………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 ………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………    
 
 
 F. What is the information of the AB1 file?
 Dye signal strength ? 
+
 ……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 ……………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 
+**1.5.3 The most common sequence editing problems:**
 
 G. Open the setting of the Trace settings and add the forward and reverse primers 
 
@@ -140,7 +148,10 @@ N. Specify the Organism database,  Cymothoidae (taxid:142082)
 O. Optimize the program to  highly similar sequences (megablast)
 
 P. Press Blast and define the status of the completeness of the gene 
-………………………………………………………………………………………………………………………………………………………..
+………………………………………………………………………………………………………………………………………………………
+
+   **1.5.4 GenBank Submission Troubleshooting: Coding Region Annotation:**
+
 
 Q. Alignment view and select the CDS features 
 What is the meaning of the following annotations ?
