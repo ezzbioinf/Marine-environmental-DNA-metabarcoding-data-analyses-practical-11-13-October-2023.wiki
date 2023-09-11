@@ -241,7 +241,7 @@ G. Download the fasta result from the header output of the MAFFT report as shown
 
 Fig 3.0
 
-![]( https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/7361464b9e503902b859aeb4410ae991e90d9014/Images/Screenshot%20from%202023-09-11%2013-43-20.png)
+![](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/7361464b9e503902b859aeb4410ae991e90d9014/Images/Screenshot%20from%202023-09-11%2013-21-44.png)
 
 Fig 4.0
 
