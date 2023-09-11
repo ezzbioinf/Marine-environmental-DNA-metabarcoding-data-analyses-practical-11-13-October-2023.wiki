@@ -235,7 +235,7 @@ E. Upload the Fasta file to MAFFT server to make multiple sequence alignment.
 
 F. Select the strategy of alignment G-INS-1 (Slow; progressive method with an accurate guide tree) then submit.
 
-G. Download the fasta result from the header output of the MAFFT report as shown in Fig. 3.0 and Fig. 4.0
+G. Download the fasta result from the header output of the MAFFT report as shown in Fig. 3.0 
 
 
 ![](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/7361464b9e503902b859aeb4410ae991e90d9014/Images/Screenshot%20from%202023-09-11%2013-44-38.png)
