@@ -6,6 +6,8 @@
 1.4.2 Taxonomy 
 
 1.4.3 Barcode Gap Summary
+
+1.4.4 Automatic barcode gap discovery
  
 **1.4.1 Retrieving and BIN Database** 
 
@@ -207,6 +209,12 @@ P. Comparison of phylogenetic tree construction methods MP and Nj?
 ……………………………………………………………………………………………………………………………………
 ……………………………………………………………………………………………………………………………………
 ……………………………………………………………………………………………………………………………………
+Q. 1.4.4 Automatic barcode gap discovery
+
+A. Open the following hyperlink, https://www.ncbi.nlm.nih.gov/nuccore/LC138010.1 for a specific organism 
+B. From the sidebar of the genbank report press run BLAST 
+C. From the BLASTn report select the first 6 sequences as shown in (Fig 1.0)
+D. Saving the aligned retrieved sequences as shown in (Fig 2.0)
 
 
 
