@@ -245,15 +245,15 @@ Fig 3.0
 
 Fig 4.0
 
-Open the  following hyperlink, https://bioinfo.mnhn.fr/abi/public/asap/asapweb.html to discover the barcode gap.
+H. Open the  following hyperlink, https://bioinfo.mnhn.fr/abi/public/asap/asapweb.html to discover the barcode gap.
 
-Upload the sequences of sequences which will be downloaded into your download folder (seqdump.txt).
+I. Upload the sequences of sequences which will be downloaded into your download folder (seqdump.txt).
 
-Select the substitution model as Jukes-Cantor. 
+J. Select the substitution model as Jukes-Cantor. 
 
-Press the Go button to discover the gap narcoding.
+K. Press the Go button to discover the gap narcoding.
 
-What are the best partitions found by ASAP (Assemble Species by Automatic Partitioning)?
+L. What are the best partitions found by ASAP (Assemble Species by Automatic Partitioning)?
 
 ………………………………………………………………………………………………………………………..
 ………………………………………………………………………………………………………………………..
