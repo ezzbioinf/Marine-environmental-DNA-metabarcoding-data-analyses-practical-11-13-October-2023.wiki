@@ -225,8 +225,7 @@ D. Saving the aligned retrieved sequences as shown in (Fig 2.0)
 
 Fig.1 The First 6 sequences had been selected according to E-VALUE
 
-
-![](Images/Screenshot from 2023-09-11 13-21-44.png)
+![](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/7361464b9e503902b859aeb4410ae991e90d9014/Images/Screenshot%20from%202023-09-11%2013-21-44.png)
 
 Fig. 2.0 shown how to download the aligned sequences
 
@@ -251,7 +250,7 @@ I. Upload the sequences of sequences which will be downloaded into your download
 
 J. Select the substitution model as Jukes-Cantor. 
 
-K. Press the Go button to discover the gap narcoding.
+K. Press the Go button to discover the gap barcoding.
 
 L. What are the best partitions found by ASAP (Assemble Species by Automatic Partitioning)?
 
