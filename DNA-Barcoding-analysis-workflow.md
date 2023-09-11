@@ -228,6 +228,9 @@ Fig.1 The First 6 sequences had been selected according to E-VALUE
 
 
 
+	Fig. 2.0 shown how to download the aligned sequences
+
+
 
 
 
