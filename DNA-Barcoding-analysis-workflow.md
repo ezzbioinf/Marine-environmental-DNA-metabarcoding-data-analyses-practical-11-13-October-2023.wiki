@@ -232,7 +232,9 @@ Fig. 2.0 shown how to download the aligned sequences
 
 
 E. Upload the Fasta file to MAFFT server to make multiple sequence alignment.
+
 F. Select the strategy of alignment G-INS-1 (Slow; progressive method with an accurate guide tree) then submit.
+
 G. Download the fasta result from the header output of the MAFFT report as shown in Fig. 3.0 and Fig. 4.0
 
 
