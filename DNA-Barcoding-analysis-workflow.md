@@ -223,6 +223,7 @@ D. Saving the aligned retrieved sequences as shown in (Fig 2.0)
 
 ![](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/fdf90e113f48dcc0a87e74bf230934284399cac5/Images/Screenshot%20from%202023-09-11%2013-16-09.png)
 
+Fig.1 The First 6 sequences had been selected according to E-VALUE
 
 
 
