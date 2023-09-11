@@ -226,18 +226,37 @@ D. Saving the aligned retrieved sequences as shown in (Fig 2.0)
 Fig.1 The First 6 sequences had been selected according to E-VALUE
 
 
+![](Images/Screenshot from 2023-09-11 13-21-44.png)
 
-
-	Fig. 2.0 shown how to download the aligned sequences
-
-
-
+Fig. 2.0 shown how to download the aligned sequences
 
 
 
+E. Upload the Fasta file to MAFFT server to make multiple sequence alignment.
+F. Select the strategy of alignment G-INS-1 (Slow; progressive method with an accurate guide tree) then submit.
+G. Download the fasta result from the header output of the MAFFT report as shown in Fig. 3.0 and Fig. 4.0
 
 
+![](https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/7361464b9e503902b859aeb4410ae991e90d9014/Images/Screenshot%20from%202023-09-11%2013-44-38.png)
 
+Fig 3.0
+
+![]( https://github.com/ezzbioinf/Marine-environmental-DNA-metabarcoding-data-analyses-practical-11-13-October-2023/blob/7361464b9e503902b859aeb4410ae991e90d9014/Images/Screenshot%20from%202023-09-11%2013-43-20.png)
+
+Fig 4.0
+
+Open the  following hyperlink, https://bioinfo.mnhn.fr/abi/public/asap/asapweb.html to discover the barcode gap.
+
+Upload the sequences of sequences which will be downloaded into your download folder (seqdump.txt).
+
+Select the substitution model as Jukes-Cantor. 
+
+Press the Go button to discover the gap narcoding.
+
+What are the best partitions found by ASAP (Assemble Species by Automatic Partitioning)?
+
+………………………………………………………………………………………………………………………..
+………………………………………………………………………………………………………………………..
 
 
 
