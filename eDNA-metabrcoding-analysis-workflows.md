@@ -55,11 +55,12 @@ http://mitofish.aori.u-tokyo.ac.jp/blast/advanced/
 https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome
 
 
-- Create a custom database from a multi-FASTA file of sequences 
+Create a custom database from a multi-FASTA file of sequences (BLAST + Ref-Database) 
 
 - Download Mitogenomes 
 
 http://mitofish.aori.u-tokyo.ac.jp/download/
+
 Hint you should download the DB of complete + partial mtDNA sequence file (mito-all)
 
 - Prepare BLAST database
