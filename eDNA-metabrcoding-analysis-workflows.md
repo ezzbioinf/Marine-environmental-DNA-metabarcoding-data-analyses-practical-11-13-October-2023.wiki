@@ -48,6 +48,25 @@ usearch -unoise3 uniques.fa -zotus zotus.fa
 usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
 ```
 
+## MiFish workflow
+
+- Download software
+
+http://mitofish.aori.u-tokyo.ac.jp/mifish/
+
+- Then rename the two pairs of DRR126155 to S73_L001_R1_001.fastq.gz| S73_L001_R2_001.fastq.gz
+
+- Drag and drop (or browse) your files, according to the Mifish pipeline we should make sure that the names are different among samples. You can upload up to 40 files in a single run. 
+
+- clustering of identical sequences, BLASTN searches are performed against the reference fish sequence database (MiFish Ref. DB.)
+
+
+- Submit and Analyze.
+
+
+## Metabarcoding taxonomic assignment.
+
+
 - Open the advanced home page of MiFish BLAST and Blastn of NCBI
 
 http://mitofish.aori.u-tokyo.ac.jp/blast/advanced/
@@ -73,20 +92,3 @@ makeblastdb -in mito-all -dbtype nucl -input_type fasta -out SerRivdb
 ```bash
 blastn -db SerRivdb -query zotus.fa -out blastout.txt
 ```
-
-## MiFish workflow
-
-- Download software
-
-http://mitofish.aori.u-tokyo.ac.jp/mifish/
-
-- Then rename the two pairs of DRR126155 to S73_L001_R1_001.fastq.gz| S73_L001_R2_001.fastq.gz
-
-- Drag and drop (or browse) your files, according to the Mifish pipeline we should make sure that the names are different among samples. You can upload up to 40 files in a single run. 
-
-- clustering of identical sequences, BLASTN searches are performed against the reference fish sequence database (MiFish Ref. DB.)
-
-
-- Submit and Analyze.
-
-
