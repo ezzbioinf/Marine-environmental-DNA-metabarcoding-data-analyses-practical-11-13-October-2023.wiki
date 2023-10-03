@@ -1,4 +1,4 @@
-## USEARCH workflow
+## 2.5. USEARCH workflow
 
 - This metabarcoding analysis workflow depends on USEARCH program, USEARCH is a popular package for metabarcoding analyses developed by Robert Edgar.
 
@@ -48,7 +48,7 @@ usearch -unoise3 uniques.fa -zotus zotus.fa
 usearch -otutab merged.fq -zotus zotus.fa -otutabout otutab_raw.txt
 ```
 
-## MiFish workflow
+## 2.6. MiFish workflow
 
 - Download software
 
@@ -64,7 +64,7 @@ http://mitofish.aori.u-tokyo.ac.jp/mifish/
 - Submit and Analyze.
 
 
-## Metabarcoding taxonomic assignment.
+## 3.1. Metabarcoding taxonomic assignment.
 
 
 - Open the advanced home page of MiFish BLAST and Blastn of NCBI
